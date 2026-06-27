@@ -345,7 +345,7 @@ def launch_gui():
             member.borrowed_books.remove(title)
             savebooks(books)
             save_members(members)
-            messagebox.showinfo("Success", f"{member.name} returned '{title}'")
+            messagebox.showinfo("Success!", f"{member.name} returned '{title}'")
             win.destroy()
         tk.Button(win, text="Return", command=submit).pack(pady=10)
     
